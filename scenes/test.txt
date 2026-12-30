@@ -1,0 +1,8 @@
+# scène pour tester la lecture du fichier
+
+image 400 367
+
+# sphere  x y z  rayon  r v b
+sphere  0 -1 3  1  255 125 0
+sphere  -2 0 4  1  0 255 0
+sphere  2 1 4   2  111 24 255
